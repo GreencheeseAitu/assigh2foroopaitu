@@ -28,7 +28,7 @@ How to Compile and Run:
 - Run the tests
 - java -cp out LabTests
 
-Screenshots:
+Screenshots: on doc document
 
 Q&A section:
 1) getArtist() can return the Artist object itself because all fields in Artist are final and there are no setters, so nobody can change it from outside. getSongs() must return a new array because arrays in Java can be changed — if I returned the real songs array, someone could write copy[0] = null and break the playlist.
